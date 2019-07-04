@@ -4,8 +4,39 @@ Goal should be divided on scenarios and small peaces goals.
 Wage is a system of goal prioritize.
 Risk allow to modify wage to decide of this what should be/shouldn't be done.
 
-Small goals are small possible actions:
+Small action goals are small possible actions:
  - bombard structure
  - bombard board
- - attack squad with bombers
- - attack squad with fighters
+ - create squad of bombers
+ - create squad of fighters
+ - create mixed squad
+ - not create squad (wait for some case)
+ - attack enemy's squad
+
+By using small action goals bigger scenario goals may take an action.
+Scenario goals:
+ - take control on selected structure (with some conditions. f.e. Fort/Bunker need to be bombarded before board move)
+ - destroy selected structure
+ - simulate attack and flee to take enemy squad/weak possible squad for another goal
+ - eliminate as many as possible of bombers (bomber's hunter)
+ - take control on Fort
+ - take control on HQ
+ - protect structure before controlling by enemy
+
+Main goals:
+ - Win as take control on HQ but it may be to weak enemy so much, that he couldn't take any of reasonable action
+
+
+Some decisions:
+ - protect squad of bombers with using fighters
+ - use more than one bomber to put bigger damages
+ - use more squads with smaller number of bombers to bigger range of attack
+ - should be more offensive or defensive
+
+The plan is:
+ - create small action goals
+ - put small actions on the list
+ - prioritize the list (AI should do this in future by wages)
+ - build some scenario goals as a list of action goals
+ - build a list of small action goals but with connection to global goal
+ - provide 
